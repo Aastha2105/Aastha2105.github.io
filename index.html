@@ -121,12 +121,18 @@ h2{font-family:'Archivo',sans-serif;font-weight:700;font-size:1.7rem;letter-spac
   transition:transform .18s ease,box-shadow .18s ease;
 }
 .card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(16,36,58,.10)}
-.card .tag{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);font-weight:500}
-.card h3{font-family:'Archivo',sans-serif;font-size:1.05rem;font-weight:700}
+.card .tag{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);font-weight:500;padding-right:52px}
+.card h3{font-family:'Archivo',sans-serif;font-size:1.05rem;font-weight:700;padding-right:52px}
 .card p{color:var(--muted);font-size:.9rem;flex:1}
 .card .stack{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--teal)}
 .card .repo{font-size:.84rem;font-weight:600;text-decoration:none;color:var(--teal)}
 .card .repo:hover{text-decoration:underline}
+.card{position:relative}
+.card .glyph{position:absolute;top:22px;right:22px;width:44px;height:44px;opacity:.9}
+.card .glyph .g-line{stroke:var(--teal);stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.card .glyph .g-dot{fill:var(--amber)}
+.card .glyph .g-soft{fill:var(--paper)}
+.card:hover .glyph{opacity:1}
 
 /* skills */
 .skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
@@ -217,7 +223,7 @@ html.anim .reveal.in{opacity:1;transform:none}
   <div class="chart-bg" aria-hidden="true"></div>
   <div class="hero">
     <div class="hero-left">
-      <p class="hero-eyebrow">Data · Machine Learning · AI · Hong Kong</p>
+      <p class="hero-eyebrow">Data · Machine Learning · AI · Automation</p>
       <h1>Aastha Goel</h1>
       <p class="hero-sub">Data and AI professional with <strong>3+ years turning complex data into scalable AI solutions</strong> across shipping, fintech, and consulting. Microsoft-certified Power BI Data Analyst (<strong>PL-300</strong>) building dashboards, machine learning models, and AI agents that ship to production.</p>
       <div class="hero-ctas">
@@ -313,6 +319,7 @@ html.anim .reveal.in{opacity:1;transform:none}
   <div class="proj-grid">
     <div class="card">
       <span class="tag">Machine Learning · Data Visualisation</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><rect class="g-line" x="6" y="24" width="7" height="14" rx="1"/><rect class="g-line" x="18" y="16" width="7" height="22" rx="1"/><rect class="g-line" x="30" y="8" width="7" height="30" rx="1"/><circle class="g-dot" cx="34" cy="5" r="3"/></svg>
       <h3>Insurance Claims Analytics Platform</h3>
       <p>End-to-end analytics platform processing 158K+ claims worth $3.51B: Python ETL with data quality scoring, SQL Server star schema warehouse, Snowflake, Power BI dashboards, and a Random Forest SLA breach predictor at 88.5% accuracy.</p>
       <span class="stack">Python · SQL Server · Snowflake · Power BI · scikit-learn</span>
@@ -320,6 +327,7 @@ html.anim .reveal.in{opacity:1;transform:none}
     </div>
     <div class="card">
       <span class="tag">AI Agents</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><path class="g-line" d="M22 22 L8 10 M22 22 L36 10 M22 22 L8 34 M22 22 L36 34"/><circle class="g-line g-soft" cx="8" cy="10" r="4"/><circle class="g-line g-soft" cx="36" cy="10" r="4"/><circle class="g-line g-soft" cx="8" cy="34" r="4"/><circle class="g-line g-soft" cx="36" cy="34" r="4"/><circle class="g-dot" cx="22" cy="22" r="5"/></svg>
       <h3>Multi-Agent Stock Analyzer</h3>
       <p>A 7-agent autonomous AI system delivering BUY/HOLD/SELL verdicts on any stock or portfolio — orchestrating fundamentals, technicals, macro, and sentiment analysis into fully automated insight generation.</p>
       <span class="stack">Python · Claude API · Finnhub</span>
@@ -327,12 +335,21 @@ html.anim .reveal.in{opacity:1;transform:none}
     </div>
     <div class="card">
       <span class="tag">AI Agents</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><path class="g-line" d="M8 10 h24 a4 4 0 0 1 4 4 v10 a4 4 0 0 1 -4 4 H18 l-7 7 v-7 H12 a4 4 0 0 1 -4 -4 V14 a4 4 0 0 1 4 -4 z"/><circle class="g-dot" cx="16" cy="19" r="2"/><circle class="g-dot" cx="23" cy="19" r="2"/><circle class="g-dot" cx="30" cy="19" r="2"/></svg>
       <h3>Natural-Language Data Query Agent</h3>
-      <p>A Copilot Studio agent in Microsoft Teams that answers natural-language questions about the fleet, backed by an automated Access-to-Excel data pipeline.</p>
+      <p>A Copilot Studio agent in Microsoft Teams that answers natural-language questions about the fleet, backed by an automated data pipeline.</p>
       <span class="stack">Copilot Studio · Power Automate · Python</span>
     </div>
     <div class="card">
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><path class="g-line" d="M7 12 h22 v16 H7 z M7 12 l11 8 l11 -8"/><path class="g-line" d="M33 22 h5 v14 H24 v-5"/><circle class="g-dot" cx="38" cy="22" r="3"/></svg>
+      <span class="tag">AI Agents · Automation</span>
+      <h3>Email-to-Knowledge-Base Agent</h3>
+      <p>An AI agent grounded on a living knowledge base: a Power Automate flow continuously archives shared-mailbox correspondence into SharePoint, giving the team a searchable, always-current source for what's happening across conversations.</p>
+      <span class="stack">Power Automate · SharePoint · Copilot Studio</span>
+    </div>
+    <div class="card">
       <span class="tag">Machine Learning</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><circle class="g-line" cx="15" cy="13" r="5"/><path class="g-line" d="M6 34 c0 -7 4 -11 9 -11 s9 4 9 11"/><path class="g-line" d="M28 22 l9 -9 M37 13 v7 M37 13 h-7"/><circle class="g-dot" cx="37" cy="13" r="3"/></svg>
       <h3>Employee Turnover Prediction</h3>
       <p>Machine learning models that predict which employees are likely to leave, giving HR teams an early-warning signal for retention planning.</p>
       <span class="stack">Python · scikit-learn · Jupyter</span>
@@ -340,6 +357,7 @@ html.anim .reveal.in{opacity:1;transform:none}
     </div>
     <div class="card">
       <span class="tag">Data Analysis</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><circle class="g-line" cx="20" cy="24" r="13"/><path class="g-line" d="M20 24 V11 A13 13 0 0 1 31 17 z"/><circle class="g-dot" cx="35" cy="34" r="3"/></svg>
       <h3>Sales Plan Analysis</h3>
       <p>Quarterly retail sales analysis for an Australian apparel brand: data wrangling, descriptive statistics, and a visualization dashboard identifying top-performing states, demographics, and peak sales periods.</p>
       <span class="stack">Python · Pandas · NumPy · Seaborn</span>
@@ -347,6 +365,7 @@ html.anim .reveal.in{opacity:1;transform:none}
     </div>
     <div class="card">
       <span class="tag">Machine Learning</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><path class="g-line" d="M6 36 L16 24 L24 29 L38 10"/><circle class="g-dot" cx="38" cy="10" r="3"/><circle class="g-line g-soft" cx="16" cy="24" r="3"/><circle class="g-line g-soft" cx="24" cy="29" r="3"/></svg>
       <h3>ML on US Sectoral Market Performance</h3>
       <p>Applying machine learning techniques to US sector-level market data to surface patterns in performance across industries.</p>
       <span class="stack">Python · scikit-learn · Jupyter</span>
@@ -354,6 +373,7 @@ html.anim .reveal.in{opacity:1;transform:none}
     </div>
     <div class="card">
       <span class="tag">Analytics</span>
+      <svg class="glyph" viewBox="0 0 44 44" aria-hidden="true"><path class="g-line" d="M8 32 a14 14 0 0 1 28 0"/><path class="g-line" d="M22 32 L30 20"/><circle class="g-dot" cx="22" cy="32" r="3"/><path class="g-line" d="M8 38 h28"/></svg>
       <h3>Regulatory Emissions Reporting</h3>
       <p>Automated ESG and EU Emissions Trading System reporting across 750+ vessels: Python and Power Automate pipelines feeding a DAX measure suite in Power BI for compliance tracking.</p>
       <span class="stack">Python · Power Automate · Power BI · DAX</span>
